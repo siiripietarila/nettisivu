@@ -1,0 +1,243 @@
+:root {
+  --pinkki: #e85b91;
+  --tumma-pinkki: #8f3e61;
+  --vaalea-pinkki: #fff0f6;
+  --tausta: #fffaf7;
+  --teksti: #49343d;
+  --vihrea: #e3efdf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--tausta);
+  color: var(--teksti);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.ylapalkki {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 7%;
+  background: #fff;
+  border-bottom: 2px solid var(--vaalea-pinkki);
+}
+
+.logo {
+  color: var(--tumma-pinkki);
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--tumma-pinkki);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.alku {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  padding: 64px 7%;
+  background: linear-gradient(135deg, #ffe2ed, #fff7f4 70%, #f3eaff);
+}
+
+.alkuteksti {
+  max-width: 650px;
+}
+
+.pieni-otsikko {
+  color: var(--tumma-pinkki);
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 10px 0 18px;
+  color: #813452;
+  font-size: clamp(2.4rem, 6vw, 4.3rem);
+  line-height: 1.1;
+}
+
+h2 {
+  color: #813452;
+  font-size: 2rem;
+  line-height: 1.25;
+}
+
+h3 {
+  color: var(--tumma-pinkki);
+}
+
+.nappi {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: var(--pinkki);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nappi:hover {
+  background: var(--tumma-pinkki);
+}
+
+.kuva {
+  width: 100%;
+  max-width: 480px;
+  justify-self: center;
+  margin: 0;
+  padding: 12px;
+  background: #fff;
+  border: 2px solid #f5d5e2;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px #9d3e6720;
+}
+
+.kuva img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.kuva figcaption {
+  padding: 8px 4px 2px;
+  font-size: 0.85rem;
+}
+
+.kuva a,
+footer a {
+  color: var(--tumma-pinkki);
+}
+
+.osio {
+  padding: 58px 7%;
+}
+
+.osio-alku {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.kortit {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.kortti {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #f5d5e2;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px #8c466014;
+}
+
+.ikoni {
+  font-size: 2rem;
+}
+
+.muistutus {
+  max-width: 850px;
+  margin: 26px auto 0;
+  padding: 20px 24px;
+  background: var(--vihrea);
+  border-radius: 18px;
+}
+
+.vinkkiosio {
+  background: var(--vaalea-pinkki);
+}
+
+.vinkit {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 900px;
+  margin: 30px auto 0;
+}
+
+.vinkki {
+  padding: 20px;
+  background: #fff;
+  border-radius: 18px;
+}
+
+footer {
+  padding: 36px 7%;
+  background: #49343d;
+  color: #fff;
+}
+
+footer h2 {
+  color: #fff;
+  font-size: 1.6rem;
+}
+
+footer a {
+  color: #ffd1e3;
+}
+
+footer li {
+  margin: 10px 0;
+}
+
+.loppu {
+  margin-top: 24px;
+}
+
+@media (max-width: 750px) {
+  .ylapalkki {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .alku {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .kortit,
+  .vinkit {
+    grid-template-columns: 1fr;
+  }
+
+  .kuva img {
+    height: 240px;
+  }
+}
